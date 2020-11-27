@@ -1,1 +1,1 @@
-GO TO GITBOOK [https://doobdev.gitbook.io/docs/](https://doobdev.gitbook.io/docs/)
+GO TO GITBOOK for not updated docs [https://doobdev.gitbook.io/docs/](https://doobdev.gitbook.io/docs/)
