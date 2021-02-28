@@ -18,3 +18,6 @@ TOKEN=
 4. You should be able to start the bot!
 
 If you need to, change the `config.json` file with your server's id, your Supporter role ID. and your User ID.
+
+
+## Any questions? Join the Discord! https://discord.gg/TXhZy64
