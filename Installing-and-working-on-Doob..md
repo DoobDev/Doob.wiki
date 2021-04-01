@@ -15,9 +15,12 @@ TOKEN=
 ```
 ###### (after the =, paste in your bot token)
 
-4. You should be able to start the bot!
+4. Now, move the `servercount.py`, `stat.py`, and `music.py` to the `NOT IN USE` folder.
+###### Documentation for Doob Music soon.
+
+5. You should be able to start the bot!
 
 If you need to, change the `config.json` file with your server's id, your Supporter role ID. and your User ID.
 
 
-## Any questions? Join the Discord! https://discord.gg/TXhZy64
+## Any questions? Ask on the GitHub Discussion page! https://github.com/DoobDev/Doob/discussions/categories/need-help
