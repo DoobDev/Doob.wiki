@@ -6,7 +6,7 @@ On Windows, go to https://www.python.org/downloads/ and download the latest vers
 On Ubuntu (or similar OS like Pop-os), follow this guide: https://linuxize.com/post/how-to-install-python-3-8-on-ubuntu-18-04/
 
 2. Install the Python Dependencies:
-This should be super easy, with this command: `pip install -r requirements.txt`
+This should be super easy, with this command: `pip install -U -r requirements.txt`
 
 3. Get a Bot Token:
 Go to https://discord.dev, and create an application, after that, go to the `Bot` section, then hit `Create a Bot`. After this, copy your `Token` and paste it into your `.env` file. Your .env should be formatted like this:
