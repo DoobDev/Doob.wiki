@@ -19,6 +19,10 @@ TOKEN=
 ```
 ###### (after the =, paste in your bot token)
 
+3.5 Turn On Intents:
+Go to https://discord.dev and then go to your application. After this go to the `Bot` section, then scroll down, then toggle both intents. 
+(See this comment for information on Doob Instances with over 75 servers: https://github.com/DoobDev/Doob/blob/72923889b0c8fc9b49dfed561f6862b24d05629f/lib/bot/__init__.py#L70)
+
 4. Now, move the `servercount.py`, `stat.py`, and `music.py` to the `NOT IN USE` folder.
 ###### Documentation for Doob Music soon.
 
