@@ -19,14 +19,14 @@ TOKEN=
 ```
 ###### (after the =, paste in your bot token)
 
-3.5 Turn On Intents:
+4. Turn On Intents:
 Go to https://discord.dev and then go to your application. After this go to the `Bot` section, then scroll down, then toggle both intents. 
 (See this comment for information on Doob Instances with over 75 servers: https://github.com/DoobDev/Doob/blob/72923889b0c8fc9b49dfed561f6862b24d05629f/lib/bot/__init__.py#L70)
 
-4. Now, move the `servercount.py`, `stat.py`, and `music.py` to the `NOT IN USE` folder.
+5. Now, move the `servercount.py`, `stat.py`, and `music.py` to the `NOT IN USE` folder.
 ###### Documentation for Doob Music soon.
 
-5. You should be able to start the bot by launching the `launcher.py` script.
+6. You should be able to start the bot by launching the `launcher.py` script.
      * If you use VSCode, press F5 to start the bot and the debugger ;)
 
 If you need to, change the `config.json` file with your server's id, your Supporter role ID. and your User ID.
